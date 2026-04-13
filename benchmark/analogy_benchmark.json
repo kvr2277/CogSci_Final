@@ -1,0 +1,979 @@
+{
+  "metadata": {
+    "name": "Cognitive Analogy Benchmark",
+    "version": "1.0",
+    "description": "60-item benchmark for evaluating analogical reasoning in LLMs through cognitive science frameworks",
+    "author": "Vinod Kisanagaram",
+    "theoretical_basis": ["Structure-Mapping Theory (Gentner, 1983)", "Relational Complexity Theory (Halford et al., 2010)"]
+  },
+  "problems": [
+    {
+      "id": 1,
+      "type": "proportional",
+      "base": {"A": "dog", "B": "bark"},
+      "target": {"C": "cat", "D": "meow"},
+      "options": ["meow", "fur", "mouse", "sleep"],
+      "correct": "meow",
+      "relation": "animal:vocalization",
+      "annotations": {
+        "surface_similarity": "high",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 2,
+      "type": "proportional",
+      "base": {"A": "sun", "B": "day"},
+      "target": {"C": "moon", "D": "night"},
+      "options": ["night", "stars", "dark", "sky"],
+      "correct": "night",
+      "relation": "celestial_body:time_period",
+      "annotations": {
+        "surface_similarity": "medium",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 3,
+      "type": "proportional",
+      "base": {"A": "painter", "B": "brush"},
+      "target": {"C": "writer", "D": "pen"},
+      "options": ["pen", "book", "paper", "ink"],
+      "correct": "pen",
+      "relation": "creator:tool",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 4,
+      "type": "proportional",
+      "base": {"A": "bird", "B": "nest"},
+      "target": {"C": "bee", "D": "hive"},
+      "options": ["hive", "honey", "flower", "sting"],
+      "correct": "hive",
+      "relation": "creature:dwelling",
+      "annotations": {
+        "surface_similarity": "medium",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 5,
+      "type": "proportional",
+      "base": {"A": "teacher", "B": "student"},
+      "target": {"C": "doctor", "D": "patient"},
+      "options": ["patient", "hospital", "medicine", "nurse"],
+      "correct": "patient",
+      "relation": "professional:recipient",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 6,
+      "type": "proportional",
+      "base": {"A": "water", "B": "ice"},
+      "target": {"C": "milk", "D": "cheese"},
+      "options": ["cheese", "butter", "cream", "yogurt"],
+      "correct": "cheese",
+      "relation": "liquid:solid_form",
+      "annotations": {
+        "surface_similarity": "medium",
+        "structural_alignment": "moderate",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 7,
+      "type": "proportional",
+      "base": {"A": "engine", "B": "car"},
+      "target": {"C": "heart", "D": "body"},
+      "options": ["body", "blood", "lung", "brain"],
+      "correct": "body",
+      "relation": "power_source:system",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 8,
+      "type": "proportional",
+      "base": {"A": "seed", "B": "tree"},
+      "target": {"C": "egg", "D": "chicken"},
+      "options": ["chicken", "bird", "feather", "nest"],
+      "correct": "chicken",
+      "relation": "origin:mature_form",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 9,
+      "type": "proportional",
+      "base": {"A": "hungry", "B": "eat"},
+      "target": {"C": "tired", "D": "sleep"},
+      "options": ["sleep", "bed", "yawn", "rest"],
+      "correct": "sleep",
+      "relation": "state:remedial_action",
+      "annotations": {
+        "surface_similarity": "medium",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 10,
+      "type": "proportional",
+      "base": {"A": "lock", "B": "key"},
+      "target": {"C": "problem", "D": "solution"},
+      "options": ["solution", "answer", "difficulty", "question"],
+      "correct": "solution",
+      "relation": "obstacle:resolver",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 11,
+      "type": "proportional",
+      "base": {"A": "captain", "B": "ship", "relation1": "commands"},
+      "target": {"C": "pilot", "D": "airplane"},
+      "options": ["airplane", "sky", "passenger", "airport"],
+      "correct": "airplane",
+      "relation": "operator:vehicle",
+      "annotations": {
+        "surface_similarity": "medium",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 12,
+      "type": "proportional",
+      "base": {"A": "author", "B": "writes", "C_base": "novel"},
+      "target": {"C": "composer", "D": "symphony"},
+      "options": ["symphony", "music", "piano", "orchestra"],
+      "correct": "symphony",
+      "relation": "creator:creates:creation",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 13,
+      "type": "proportional",
+      "base": {"A": "fish", "B": "swim", "C_base": "water"},
+      "target": {"C": "bird", "D": "sky"},
+      "options": ["sky", "fly", "wing", "tree"],
+      "correct": "sky",
+      "relation": "animal:locomotion:medium",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 14,
+      "type": "proportional",
+      "base": {"A": "chef", "B": "kitchen", "C_base": "restaurant"},
+      "target": {"C": "surgeon", "D": "hospital"},
+      "options": ["hospital", "scalpel", "patient", "nurse"],
+      "correct": "hospital",
+      "relation": "professional:workspace:institution",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 15,
+      "type": "proportional",
+      "base": {"A": "plant", "B": "sunlight", "C_base": "photosynthesis"},
+      "target": {"C": "human", "D": "digestion"},
+      "options": ["digestion", "food", "stomach", "eating"],
+      "correct": "digestion",
+      "relation": "organism:energy_source:process",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "moderate",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 16,
+      "type": "proportional",
+      "base": {"A": "lawyer", "B": "defends", "C_base": "client", "D_base": "court"},
+      "target": {"C": "soldier", "D": "battlefield"},
+      "options": ["battlefield", "country", "weapon", "enemy"],
+      "correct": "battlefield",
+      "relation": "agent:action:recipient:location",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "moderate",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 17,
+      "type": "proportional",
+      "base": {"A": "student", "B": "learns", "C_base": "teacher", "D_base": "classroom"},
+      "target": {"C": "apprentice", "D": "workshop"},
+      "options": ["workshop", "master", "craft", "tools"],
+      "correct": "workshop",
+      "relation": "learner:learning:instructor:setting",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 18,
+      "type": "proportional",
+      "base": {"A": "river", "B": "flows", "C_base": "valley", "D_base": "ocean"},
+      "target": {"C": "electricity", "D": "appliance"},
+      "options": ["appliance", "wire", "power_plant", "outlet"],
+      "correct": "appliance",
+      "relation": "substance:movement:path:destination",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "moderate",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 19,
+      "type": "proportional",
+      "base": {"A": "king", "B": "rules"},
+      "target": {"C": "president", "D": "governs"},
+      "options": ["governs", "votes", "campaigns", "serves"],
+      "correct": "governs",
+      "relation": "leader:authority_action",
+      "annotations": {
+        "surface_similarity": "high",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 20,
+      "type": "proportional",
+      "base": {"A": "telescope", "B": "stars"},
+      "target": {"C": "microscope", "D": "cells"},
+      "options": ["cells", "bacteria", "lens", "small"],
+      "correct": "cells",
+      "relation": "instrument:observation_target",
+      "annotations": {
+        "surface_similarity": "high",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 21,
+      "type": "proportional",
+      "base": {"A": "hammer", "B": "nail"},
+      "target": {"C": "screwdriver", "D": "screw"},
+      "options": ["screw", "wood", "drill", "turn"],
+      "correct": "screw",
+      "relation": "tool:fastener",
+      "annotations": {
+        "surface_similarity": "high",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 22,
+      "type": "proportional",
+      "base": {"A": "thermometer", "B": "temperature"},
+      "target": {"C": "clock", "D": "time"},
+      "options": ["time", "hours", "ticking", "hands"],
+      "correct": "time",
+      "relation": "instrument:measured_quantity",
+      "annotations": {
+        "surface_similarity": "medium",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 23,
+      "type": "proportional",
+      "base": {"A": "chapter", "B": "book"},
+      "target": {"C": "verse", "D": "poem"},
+      "options": ["poem", "song", "stanza", "rhyme"],
+      "correct": "poem",
+      "relation": "part:whole",
+      "annotations": {
+        "surface_similarity": "medium",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 24,
+      "type": "proportional",
+      "base": {"A": "acorn", "B": "oak"},
+      "target": {"C": "caterpillar", "D": "butterfly"},
+      "options": ["butterfly", "cocoon", "wing", "insect"],
+      "correct": "butterfly",
+      "relation": "immature:mature",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated"
+      }
+    },
+    {
+      "id": 25,
+      "type": "narrative",
+      "base_story": "A general positioned troops on high ground before the enemy arrived. When the attack came, the elevated position gave his forces a decisive advantage.",
+      "target_story": "A chess player developed pieces to control the center early in the game.",
+      "question": "What is the analogous outcome in chess?",
+      "options": ["The central control gave strategic advantage in later moves", "The player captured many pieces", "The game ended in a draw", "The opponent resigned immediately"],
+      "correct": "The central control gave strategic advantage in later moves",
+      "relation": "strategic_positioning:subsequent_advantage",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 26,
+      "type": "narrative",
+      "base_story": "A gardener noticed weeds appearing but ignored them because they were small. Weeks later, the weeds had overtaken the garden and choked the vegetables.",
+      "target_story": "A manager noticed minor conflicts between team members but decided not to intervene.",
+      "question": "What is the likely analogous outcome?",
+      "options": ["The conflicts escalated and damaged team productivity", "The team resolved issues on their own", "The manager was promoted", "New team members were hired"],
+      "correct": "The conflicts escalated and damaged team productivity",
+      "relation": "neglected_small_problem:escalation:negative_outcome",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 27,
+      "type": "narrative",
+      "base_story": "An architect designed a building with a strong foundation but neglected the roof. During heavy rains, the interior was damaged despite the solid base.",
+      "target_story": "A student mastered fundamental math concepts but never learned to apply them to word problems.",
+      "question": "What is the analogous consequence?",
+      "options": ["The student struggled on exams requiring practical application", "The student excelled in mathematics", "The student became a math teacher", "The student avoided math entirely"],
+      "correct": "The student struggled on exams requiring practical application",
+      "relation": "incomplete_preparation:failure_at_application",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 28,
+      "type": "narrative",
+      "base_story": "A river eroded rock slowly over centuries, eventually carving a deep canyon. The persistent force, though gentle, transformed the landscape.",
+      "target_story": "A researcher published small studies consistently over many years.",
+      "question": "What is the analogous outcome?",
+      "options": ["The accumulated work significantly advanced the field", "The researcher became famous quickly", "The studies were all retracted", "Other researchers ignored the work"],
+      "correct": "The accumulated work significantly advanced the field",
+      "relation": "persistent_small_force:cumulative_major_effect",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 29,
+      "type": "narrative",
+      "base_story": "A doctor treated symptoms with medication but never identified the underlying disease. The patient felt better temporarily but the condition worsened over time.",
+      "target_story": "A company addressed customer complaints by offering refunds without investigating product defects.",
+      "question": "What is the analogous long-term result?",
+      "options": ["Customer satisfaction declined as the same problems persisted", "The company became more profitable", "Complaints stopped completely", "The product won quality awards"],
+      "correct": "Customer satisfaction declined as the same problems persisted",
+      "relation": "superficial_fix:underlying_problem_persists:eventual_failure",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 30,
+      "type": "narrative",
+      "base_story": "A master craftsman taught an apprentice by first having them observe, then practice simple tasks, and finally attempt complex projects under supervision.",
+      "target_story": "A swimming coach trains beginners by first having them watch demonstrations, then practice floating, and finally attempt strokes with guidance.",
+      "question": "What shared principle underlies both approaches?",
+      "options": ["Graduated complexity with scaffolded support", "Learning requires natural talent", "Speed is more important than accuracy", "Independent practice is best"],
+      "correct": "Graduated complexity with scaffolded support",
+      "relation": "observation:simple_practice:complex_supervised_practice",
+      "annotations": {
+        "surface_similarity": "medium",
+        "structural_alignment": "strong",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 31,
+      "type": "narrative",
+      "base_story": "Bees in a hive communicate flower locations through dance movements. Each bee follows the directions and finds nectar, then returns to share new location information.",
+      "target_story": "Scientists publish findings in journals. Other researchers read and build on the work, then publish their own extensions.",
+      "question": "What structural feature do these systems share?",
+      "options": ["Distributed information sharing enabling collective progress", "Central authority directing all activity", "Competition preventing cooperation", "Random exploration without communication"],
+      "correct": "Distributed information sharing enabling collective progress",
+      "relation": "information_encoding:transmission:reception:extension",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 32,
+      "type": "narrative",
+      "base_story": "A forest fire destroyed trees but deposited nutrients in the soil. Seeds that had been dormant germinated in the newly opened sunlight, and the forest eventually grew back more diverse than before.",
+      "target_story": "A company went bankrupt during an economic crisis, releasing talented employees into the job market.",
+      "question": "What is the analogous positive outcome?",
+      "options": ["The employees started innovative new companies", "The industry collapsed entirely", "The employees never found work", "The original company was rebuilt exactly"],
+      "correct": "The employees started innovative new companies",
+      "relation": "destruction:release_of_resources:new_growth:increased_diversity",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 33,
+      "type": "narrative",
+      "base_story": "A dam holds back water, accumulating potential energy. When gates open, the released water generates electricity through turbines.",
+      "target_story": "A student delays gratification, saving money each month instead of spending.",
+      "question": "What is the analogous beneficial release?",
+      "options": ["The accumulated savings fund a major investment or goal", "The money loses value over time", "The student forgets about the savings", "The bank closes the account"],
+      "correct": "The accumulated savings fund a major investment or goal",
+      "relation": "restraint:accumulation:controlled_release:productive_outcome",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 34,
+      "type": "narrative",
+      "base_story": "An immune system encounters a pathogen, develops antibodies, and retains memory cells. Upon re-exposure, the response is faster and stronger.",
+      "target_story": "A company faces a supply chain disruption, develops alternative suppliers, and documents the process.",
+      "question": "What is the analogous benefit of the second encounter?",
+      "options": ["Future disruptions are handled more efficiently", "The company fails immediately", "The original supplier returns", "Documentation is lost"],
+      "correct": "Future disruptions are handled more efficiently",
+      "relation": "challenge:adaptation:memory:improved_response",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 35,
+      "type": "narrative",
+      "base_story": "A thermostat measures temperature, compares it to a set point, and activates heating or cooling to maintain equilibrium.",
+      "target_story": "A central bank monitors inflation, compares it to target rates, and adjusts interest rates.",
+      "question": "What shared mechanism do these systems employ?",
+      "options": ["Negative feedback control maintaining stability", "Positive feedback amplifying changes", "Open-loop control without monitoring", "Random adjustments"],
+      "correct": "Negative feedback control maintaining stability",
+      "relation": "measurement:comparison:corrective_action:equilibrium",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 36,
+      "type": "narrative",
+      "base_story": "A sculptor removes stone to reveal a statue that was 'always there' within the block. The process is subtractive rather than additive.",
+      "target_story": "An editor reviews a manuscript, cutting unnecessary passages to reveal the essential narrative.",
+      "question": "What principle connects these activities?",
+      "options": ["Refinement through removal reveals essential form", "Addition improves quality", "Speed determines success", "Original material is worthless"],
+      "correct": "Refinement through removal reveals essential form",
+      "relation": "raw_material:subtraction:essential_form_revealed",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 37,
+      "type": "narrative",
+      "base_story": "A jazz band improvises together, with each musician responding to others' contributions while maintaining the underlying harmonic structure.",
+      "target_story": "A brainstorming team generates ideas, with each member building on others' suggestions while keeping the project goals in mind.",
+      "question": "What structural similarity characterizes both?",
+      "options": ["Constrained collaborative creativity within shared framework", "Strict adherence to predetermined scripts", "Individual work without interaction", "Competition between participants"],
+      "correct": "Constrained collaborative creativity within shared framework",
+      "relation": "individual_contribution:mutual_responsiveness:shared_constraint",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 38,
+      "type": "narrative",
+      "base_story": "A vaccine introduces weakened pathogens, training the immune system to recognize threats without causing disease.",
+      "target_story": "Flight simulators expose pilots to emergency scenarios, training responses without actual danger.",
+      "question": "What principle connects these preparations?",
+      "options": ["Safe exposure to controlled challenges builds real-world capability", "Real dangers are the only effective teachers", "Training is unnecessary with natural ability", "Simulations create overconfidence"],
+      "correct": "Safe exposure to controlled challenges builds real-world capability",
+      "relation": "controlled_challenge:safe_learning:real_world_preparedness",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 39,
+      "type": "narrative",
+      "base_story": "A chain is only as strong as its weakest link. A heavy load will cause failure at the weakest point regardless of the strength of other links.",
+      "target_story": "A security system has multiple components. An attacker only needs to find one vulnerability to gain access.",
+      "question": "What shared principle characterizes both systems?",
+      "options": ["System reliability limited by weakest component", "All components contribute equally", "Redundancy ensures complete safety", "Strength accumulates additively"],
+      "correct": "System reliability limited by weakest component",
+      "relation": "sequential_dependency:weakest_point:system_failure",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 40,
+      "type": "narrative",
+      "base_story": "Predator and prey populations oscillate: more prey leads to more predators, which reduces prey, which then reduces predators, allowing prey to recover.",
+      "target_story": "Product popularity and availability cycle: high demand leads to stockouts, which reduces sales, which leads to overproduction, which reduces prices and increases demand.",
+      "question": "What dynamic pattern do both exhibit?",
+      "options": ["Coupled oscillations with phase-delayed feedback", "Steady equilibrium maintenance", "Monotonic growth", "Random fluctuations"],
+      "correct": "Coupled oscillations with phase-delayed feedback",
+      "relation": "coupled_variables:delayed_feedback:oscillation",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 41,
+      "type": "narrative",
+      "base_story": "A translator converts a novel from French to English, preserving meaning while changing surface form. Some nuances are inevitably lost or transformed.",
+      "target_story": "A programmer rewrites an algorithm from Python to C++, maintaining functionality while changing implementation.",
+      "question": "What do both transformations preserve?",
+      "options": ["Functional equivalence despite representational change", "Exact surface features", "Original authorship", "Processing speed"],
+      "correct": "Functional equivalence despite representational change",
+      "relation": "source_representation:transformation:preserved_function:surface_change",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 42,
+      "type": "narrative",
+      "base_story": "A lighthouse warns ships of dangerous rocks by emitting a distinctive light pattern visible for miles.",
+      "target_story": "Warning labels on chemicals alert handlers to specific hazards through standardized symbols.",
+      "question": "What function do both serve?",
+      "options": ["Communicating danger through perceptible signals before harm occurs", "Physically preventing access", "Documenting past incidents", "Providing navigation assistance"],
+      "correct": "Communicating danger through perceptible signals before harm occurs",
+      "relation": "hazard:signal:perception:avoidance",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "quaternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 43,
+      "type": "narrative",
+      "base_story": "A tree's roots spread wide and deep, providing stability and gathering water even when the surface is dry.",
+      "target_story": "A company diversifies its revenue streams across multiple markets and products.",
+      "question": "What advantage does spreading provide?",
+      "options": ["Resilience through distributed resource access", "Faster growth", "Simpler management", "Reduced costs"],
+      "correct": "Resilience through distributed resource access",
+      "relation": "distribution:multiple_sources:stability_under_adversity",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 44,
+      "type": "narrative",
+      "base_story": "A composer writes a theme, then creates variations that explore the theme's possibilities while maintaining recognizable connection to the original.",
+      "target_story": "A scientist develops a hypothesis, then designs experiments that test different aspects while maintaining connection to the central question.",
+      "question": "What structural approach do both employ?",
+      "options": ["Systematic exploration of variations on a central idea", "Random generation of unconnected elements", "Rigid repetition without change", "Complete abandonment of starting point"],
+      "correct": "Systematic exploration of variations on a central idea",
+      "relation": "central_idea:systematic_variation:maintained_coherence",
+      "annotations": {
+        "surface_similarity": "low",
+        "structural_alignment": "strong",
+        "relational_complexity": "ternary",
+        "systematicity": "connected"
+      }
+    },
+    {
+      "id": 45,
+      "type": "surface_conflict",
+      "base": {"A": "surgeon", "B": "scalpel"},
+      "target": {"C": "sculptor"},
+      "options": ["chisel", "operating_room", "patient", "marble"],
+      "correct": "chisel",
+      "surface_distractor": "marble",
+      "distractor_rationale": "Marble is more associated with sculpting domain but chisel preserves tool relation",
+      "relation": "professional:precision_tool",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 46,
+      "type": "surface_conflict",
+      "base": {"A": "general", "B": "army"},
+      "target": {"C": "conductor"},
+      "options": ["orchestra", "baton", "music", "symphony"],
+      "correct": "orchestra",
+      "surface_distractor": "music",
+      "distractor_rationale": "Music is more associated with conductor's domain but orchestra preserves group-led relation",
+      "relation": "leader:group_led",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 47,
+      "type": "surface_conflict",
+      "base": {"A": "plaintiff", "B": "defendant"},
+      "target": {"C": "predator"},
+      "options": ["prey", "hunting", "teeth", "jungle"],
+      "correct": "prey",
+      "surface_distractor": "hunting",
+      "distractor_rationale": "Hunting is semantically close to predator but prey preserves opposing-party relation",
+      "relation": "opposing_parties",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "semantic_vs_relational"
+      }
+    },
+    {
+      "id": 48,
+      "type": "surface_conflict",
+      "base": {"A": "arrow", "B": "bow"},
+      "target": {"C": "bullet"},
+      "options": ["gun", "target", "metal", "soldier"],
+      "correct": "gun",
+      "surface_distractor": "metal",
+      "distractor_rationale": "Metal shares material property with bullet but gun preserves projectile:launcher relation",
+      "relation": "projectile:launcher",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "attribute_vs_relation"
+      }
+    },
+    {
+      "id": 49,
+      "type": "surface_conflict",
+      "base": {"A": "caterpillar", "B": "butterfly"},
+      "target": {"C": "tadpole"},
+      "options": ["frog", "pond", "swimming", "green"],
+      "correct": "frog",
+      "surface_distractor": "pond",
+      "distractor_rationale": "Pond is associated with tadpole habitat but frog preserves metamorphosis relation",
+      "relation": "larval_form:adult_form",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 50,
+      "type": "surface_conflict",
+      "base": {"A": "oasis", "B": "desert"},
+      "target": {"C": "island"},
+      "options": ["ocean", "palm_tree", "sand", "beach"],
+      "correct": "ocean",
+      "surface_distractor": "sand",
+      "distractor_rationale": "Sand is associated with both island and desert but ocean preserves refuge:surrounding relation",
+      "relation": "refuge:surrounding_expanse",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "attribute_vs_relation"
+      }
+    },
+    {
+      "id": 51,
+      "type": "surface_conflict",
+      "base": {"A": "virus", "B": "cell"},
+      "target": {"C": "hacker"},
+      "options": ["computer_system", "keyboard", "code", "internet"],
+      "correct": "computer_system",
+      "surface_distractor": "code",
+      "distractor_rationale": "Code is associated with hacker's activity but computer_system preserves invader:invaded relation",
+      "relation": "invader:invaded_system",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 52,
+      "type": "surface_conflict",
+      "base": {"A": "key", "B": "lock"},
+      "target": {"C": "password"},
+      "options": ["account", "computer", "typing", "security"],
+      "correct": "account",
+      "surface_distractor": "security",
+      "distractor_rationale": "Security is semantically related to passwords but account preserves opener:secured_entity relation",
+      "relation": "access_mechanism:secured_entity",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "semantic_vs_relational"
+      }
+    },
+    {
+      "id": 53,
+      "type": "surface_conflict",
+      "base": {"A": "architect", "B": "blueprint"},
+      "target": {"C": "composer"},
+      "options": ["score", "piano", "music", "concert"],
+      "correct": "score",
+      "surface_distractor": "music",
+      "distractor_rationale": "Music is core to composer's domain but score preserves creator:plan_document relation",
+      "relation": "creator:design_document",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 54,
+      "type": "surface_conflict",
+      "base": {"A": "trial", "B": "verdict"},
+      "target": {"C": "experiment"},
+      "options": ["conclusion", "laboratory", "scientist", "hypothesis"],
+      "correct": "conclusion",
+      "surface_distractor": "laboratory",
+      "distractor_rationale": "Laboratory is associated with experiments but conclusion preserves process:outcome relation",
+      "relation": "investigative_process:final_determination",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 55,
+      "type": "surface_conflict",
+      "base": {"A": "coach", "B": "athlete"},
+      "target": {"C": "mentor"},
+      "options": ["protege", "wisdom", "advice", "experience"],
+      "correct": "protege",
+      "surface_distractor": "advice",
+      "distractor_rationale": "Advice is associated with mentoring activity but protege preserves guide:guided relation",
+      "relation": "guide:guided_individual",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 56,
+      "type": "surface_conflict",
+      "base": {"A": "drought", "B": "famine"},
+      "target": {"C": "recession"},
+      "options": ["unemployment", "economy", "money", "banks"],
+      "correct": "unemployment",
+      "surface_distractor": "economy",
+      "distractor_rationale": "Economy is the domain of recession but unemployment preserves cause:consequence relation",
+      "relation": "adverse_condition:resulting_hardship",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 57,
+      "type": "surface_conflict",
+      "base": {"A": "map", "B": "territory"},
+      "target": {"C": "model"},
+      "options": ["reality", "simulation", "computer", "mathematics"],
+      "correct": "reality",
+      "surface_distractor": "simulation",
+      "distractor_rationale": "Simulation is associated with models but reality preserves representation:represented relation",
+      "relation": "representation:represented_entity",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 58,
+      "type": "surface_conflict",
+      "base": {"A": "hypothesis", "B": "theory"},
+      "target": {"C": "sketch"},
+      "options": ["painting", "pencil", "canvas", "artist"],
+      "correct": "painting",
+      "surface_distractor": "pencil",
+      "distractor_rationale": "Pencil is tool for sketching but painting preserves preliminary:refined relation",
+      "relation": "preliminary_version:refined_version",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 59,
+      "type": "surface_conflict",
+      "base": {"A": "symptom", "B": "disease"},
+      "target": {"C": "smoke"},
+      "options": ["fire", "ash", "chimney", "gray"],
+      "correct": "fire",
+      "surface_distractor": "chimney",
+      "distractor_rationale": "Chimney is associated with smoke but fire preserves indicator:underlying_cause relation",
+      "relation": "observable_sign:underlying_cause",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "domain_vs_relation"
+      }
+    },
+    {
+      "id": 60,
+      "type": "surface_conflict",
+      "base": {"A": "question", "B": "answer"},
+      "target": {"C": "problem"},
+      "options": ["solution", "difficulty", "mathematics", "thinking"],
+      "correct": "solution",
+      "surface_distractor": "difficulty",
+      "distractor_rationale": "Difficulty is semantically close to problem but solution preserves inquiry:resolution relation",
+      "relation": "inquiry:resolution",
+      "annotations": {
+        "surface_similarity": "conflict",
+        "structural_alignment": "strong",
+        "relational_complexity": "binary",
+        "systematicity": "isolated",
+        "conflict_type": "semantic_vs_relational"
+      }
+    }
+  ]
+}

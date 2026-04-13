@@ -1,0 +1,59 @@
+[
+  {
+    "problem_id": 1,
+    "problem_type": "proportional",
+    "model": "gpt-4",
+    "strategy": "zero_shot",
+    "extracted_answer": "meow",
+    "correct_answer": "meow",
+    "is_correct": true,
+    "annotations": {"surface_similarity": "high", "relational_complexity": "binary"},
+    "success": true
+  },
+  {
+    "problem_id": 2,
+    "problem_type": "proportional",
+    "model": "gpt-4",
+    "strategy": "zero_shot",
+    "extracted_answer": "night",
+    "correct_answer": "night",
+    "is_correct": true,
+    "annotations": {"surface_similarity": "medium", "relational_complexity": "binary"},
+    "success": true
+  },
+  {
+    "problem_id": 45,
+    "problem_type": "surface_conflict",
+    "model": "gpt-4",
+    "strategy": "zero_shot",
+    "extracted_answer": "marble",
+    "correct_answer": "chisel",
+    "is_correct": false,
+    "error_category": "surface_matching",
+    "annotations": {"surface_similarity": "conflict", "relational_complexity": "binary"},
+    "success": true
+  },
+  {
+    "problem_id": 25,
+    "problem_type": "narrative",
+    "model": "gpt-4",
+    "strategy": "zero_shot",
+    "extracted_answer": "The central control gave strategic advantage in later moves",
+    "correct_answer": "The central control gave strategic advantage in later moves",
+    "is_correct": true,
+    "annotations": {"surface_similarity": "low", "relational_complexity": "ternary"},
+    "success": true
+  },
+  {
+    "problem_id": 16,
+    "problem_type": "proportional",
+    "model": "gpt-4",
+    "strategy": "zero_shot",
+    "extracted_answer": "country",
+    "correct_answer": "battlefield",
+    "is_correct": false,
+    "error_category": "relational_misidentification",
+    "annotations": {"surface_similarity": "low", "relational_complexity": "quaternary"},
+    "success": true
+  }
+]
